@@ -1,0 +1,7 @@
+{
+  "name": "Tanaw",
+  "description": "A streamlined recruitment platform connecting Filipino blue-collar skilled workers with European employers, featuring AI-driven voice interviews and automated candidate screening.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
